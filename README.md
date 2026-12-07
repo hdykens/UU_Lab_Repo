@@ -1,5 +1,15 @@
 # Lab 10 Assignment
 
+## *In the [`lab_11/`](https://github.com/hdykens/UU_Lab_Repo/tree/main/lab_11) directory*
+
+## *Worked on by Tejas Reddy, Hannah Sweazey, and Hannah Dykens*
+
+`lab_11/Lab11_soccer_lab.ipynb` --> lab with answers
+
+`lab_11/poisson_pre-lab_completed.ipynb` --> in-class coding and help
+
+# Lab 10 Assignment
+
 ## *In the [`lab_10/`](https://github.com/hdykens/UU_Lab_Repo/tree/main/lab_10) directory*
 
 ## *Worked on by Tejas Reddy, Hannah Sweazey, and Hannah Dykens*
